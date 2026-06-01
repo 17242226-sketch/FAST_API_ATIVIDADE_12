@@ -1,0 +1,19 @@
+# Ambiente Virtual
+.venv/
+venv/
+env/
+
+# Caches do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Configurações de IDEs (Opcional, mas recomendado)
+.vscode/
+.idea/
+
+# Arquivos de variáveis de ambiente (caso use no futuro)
+.env
